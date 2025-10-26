@@ -1,0 +1,6 @@
+#テキストファイルの改行をLFに設定
+* text=auto eol=lf
+
+#Windows環境で実行する以下の拡張子のみ改行をCRLF設定
+*.bat text eol=crlf
+*.cmd text eol=crlf
